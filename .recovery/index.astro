@@ -1,0 +1,595 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import PortfolioMap from '@components/PortfolioMap';
+---
+
+<BaseLayout title="Conner Myers">
+  <div class="home-page design-b">
+    <div class="design-b__scanlines" aria-hidden="true"></div>
+    <div class="design-b__grid" aria-hidden="true"></div>
+
+    <div class="design-b__shell">
+      <!-- Terminal header -->
+      <header class="design-b__header">
+        <div class="design-b__terminal-bar">
+          <span class="design-b__dot design-b__dot--red"></span>
+          <span class="design-b__dot design-b__dot--yellow"></span>
+          <span class="design-b__dot design-b__dot--green"></span>
+          <span class="design-b__terminal-title">~/conner/portfolio.sys</span>
+        </div>
+        <div class="design-b__hero">
+          <div class="design-b__hero-main">
+            <p class="design-b__prompt"><span class="design-b__blink">▸</span> whoami</p>
+            <h1 class="design-b__glitch" data-text="CONNER MYERS">CONNER MYERS</h1>
+            <p class="design-b__subtitle">CS/CYBERSEC · USAF VET · UNITY DEV · FARMER</p>
+            <div class="design-b__bio">
+              <p>&gt; Hi, I'm Conner. I graduated in May 2026 at the age of 30 with a B.S. in computer science/cybersecurity from Liberty University. The timeline of my life is rather nonlinear and looks pretty neat on a map, feel free to check it out in the map space below. Massive credit to my mom for taking pictures throughout the years and organizing them.</p>
+              <p>&gt; Whether you're a friend, family member, or stranger on the internet, I hope this page helps us connect a little closer. If you want to get in touch, please don't hesitate to send me an email at <a href="mailto:conn0myers@gmail.com">conn0myers@gmail.com</a>.</p>
+            </div>
+          </div>
+          <div class="design-b__avatar-wrap portrait-anchor">
+            <div class="design-b__avatar-ring">
+              <img src="/images/Me.jpg" alt="Conner Myers" class="design-b__avatar" width="140" height="140" />
+            </div>
+            <span class="design-b__avatar-label">[ ONLINE ]</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Map -->
+      <section class="design-b__map home-map-row" aria-label="Life map">
+        <div class="design-b__panel map-panel">
+          <div class="design-b__panel-header">
+            <span class="design-b__panel-tag">GEO_DATA</span>
+            <span class="design-b__panel-status">LIVE</span>
+          </div>
+          <div class="map-panel__inner">
+            <PortfolioMap client:only="react" />
+          </div>
+        </div>
+      </section>
+
+      <main class="design-b__main home-main">
+        <div class="home-main__content">
+
+          <section class="design-b__block">
+            <h2 class="design-b__section-head"><span class="design-b__hash">#</span> WORK_EXPERIENCE</h2>
+            <p class="design-b__desc">In 2017 I enlisted in the United States Air Force, following in the footsteps of my dad. During my four year term I traveled to California, Colorado and New Mexico to work on military satellite communications (MILSATCOM). I was told that for national security resons I wasn't allowed to take pictures of what I did, but you can see my full work history on LinkedIn by clicking on the card below.</p>
+            <div class="design-b__cards">
+              <a href="https://www.linkedin.com/in/conner-myers-0411481b1/" target="_blank" rel="noopener noreferrer" class="design-b__card waypoint-card" style="--card-bg: url('/images/cards/usaf.jpg')">
+                <div class="design-b__card-frame"></div>
+                <span class="design-b__card-label">USAF / MILSATCOM (2017 - 2021)</span>
+                <span class="design-b__card-action">[ LINKEDIN ] →</span>
+              </a>
+            </div>
+          </section>
+
+          <section class="design-b__block">
+            <h2 class="design-b__section-head"><span class="design-b__hash">#</span> PROJECTS</h2>
+            <p class="design-b__desc">In university I got curious about game development so I took a free course online for Unity. You can check out two prototype games I built below, just curb your expectations.</p>
+            <div class="design-b__cards">
+              <div class="design-b__card design-b__card--unity waypoint-card" style="--card-bg: url('/images/cards/Unity.webp')">
+                <div class="design-b__card-frame"></div>
+                <span class="design-b__card-label">Unity Game Dev Course</span>
+                <div class="design-b__unity-row">
+                  <a href="https://piancavallo.itch.io/unity-vehicle-demo" target="_blank" rel="noopener noreferrer" class="design-b__unity-tile" style="--card-bg: url('/images/Unity Tank driving thumbnail.jpg')">
+                    <span>Tank Driver's Ed</span>
+                    <span class="design-b__unity-go">PLAY →</span>
+                  </a>
+                  <a href="https://piancavallo.itch.io/soccer" target="_blank" rel="noopener noreferrer" class="design-b__unity-tile" style="--card-bg: url('/images/Soccer.jpg')">
+                    <span>Soccer</span>
+                    <span class="design-b__unity-go">PLAY →</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="design-b__block">
+            <h2 class="design-b__section-head"><span class="design-b__hash">#</span> HOBBIES</h2>
+            <p class="design-b__desc">In the summer and fall of 2023 I lived (in a barn) and worked on an organic farm in north-western Arkansas. I've since found great joy in growing my own food at home.</p>
+            <div class="design-b__cards design-b__cards--duo">
+              <a href="/media?tab=garden" class="design-b__card waypoint-card" style="--card-bg: url('/images/cards/garden.jpg')">
+                <div class="design-b__card-frame"></div>
+                <span class="design-b__card-label">Backyard Garden</span>
+                <span class="design-b__card-action">VIEW →</span>
+              </a>
+              <a href="/media?tab=books" class="design-b__card waypoint-card" style="--card-bg: url('/images/cards/library.webp')">
+                <div class="design-b__card-frame"></div>
+                <span class="design-b__card-label">Library</span>
+                <span class="design-b__card-action">BROWSE →</span>
+              </a>
+            </div>
+            <p class="design-b__desc design-b__desc--small">I'm keeping a digital libary of the books I've been reading.</p>
+          </section>
+
+          <section class="design-b__block design-b__block--contact">
+            <h2 class="design-b__section-head"><span class="design-b__hash">#</span> CONTACT</h2>
+            <div class="design-b__contact contact-stamps" aria-label="Contact links">
+              <a href="https://www.linkedin.com/in/conner-myers-0411481b1/" target="_blank" rel="noopener noreferrer" class="design-b__btn design-b__btn--cyan">LINKEDIN</a>
+              <button id="email-copy-button" type="button" data-email="conn0myers@gmail.com" class="design-b__btn design-b__btn--magenta">
+                <span class="stamp-button__default">EMAIL</span>
+                <span class="stamp-button__copied" aria-hidden="true">COPIED</span>
+              </button>
+              <a href="/Conner_Myers_Resume.pdf" target="_blank" rel="noopener noreferrer" class="design-b__btn design-b__btn--green" title="Open resume (PDF)">RESUME</a>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="design-b__footer">
+        <span>© {new Date().getFullYear()} CONNER MYERS</span>
+        <span class="design-b__footer-sep">|</span>
+        <span>BUILT WITH <a href="https://astro.build/" target="_blank" rel="noopener noreferrer">ASTRO.JS</a></span>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    const emailButton = document.getElementById('email-copy-button');
+    let copyFeedbackTimeout: ReturnType<typeof setTimeout> | null = null;
+    emailButton?.addEventListener('click', async () => {
+      const email = emailButton.dataset.email;
+      if (!email) return;
+      await navigator.clipboard.writeText(email);
+      emailButton.classList.add('is-copied');
+      if (copyFeedbackTimeout) clearTimeout(copyFeedbackTimeout);
+      copyFeedbackTimeout = setTimeout(() => emailButton.classList.remove('is-copied'), 1250);
+    });
+  </script>
+
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap');
+
+    html, body {
+      background: #050510 !important;
+      background-image: none !important;
+      color: #c8f0ff !important;
+      font-family: 'Share Tech Mono', 'Courier New', monospace !important;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Orbitron', sans-serif !important;
+      color: #00f0ff !important;
+      letter-spacing: 0.08em !important;
+    }
+  </style>
+
+  <style>
+    .design-b {
+      position: relative;
+      min-height: 100svh;
+      background: #050510;
+      color: #c8f0ff;
+      overflow-x: hidden;
+    }
+
+    .design-b__scanlines {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        0deg,
+        transparent 0 2px,
+        rgba(0, 0, 0, 0.15) 2px 4px
+      );
+      opacity: 0.4;
+    }
+
+    .design-b__grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(0, 240, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    .design-b__shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    .design-b__terminal-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1rem;
+      background: #0a0a1a;
+      border: 1px solid rgba(0, 240, 255, 0.3);
+      border-bottom: none;
+      border-radius: 6px 6px 0 0;
+    }
+
+    .design-b__dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .design-b__dot--red { background: #ff0055; box-shadow: 0 0 8px #ff0055; }
+    .design-b__dot--yellow { background: #ffcc00; box-shadow: 0 0 8px #ffcc00; }
+    .design-b__dot--green { background: #00ff88; box-shadow: 0 0 8px #00ff88; }
+
+    .design-b__terminal-title {
+      margin-left: 0.5rem;
+      font-size: 0.75rem;
+      color: #5a7a8a;
+      letter-spacing: 0.1em;
+    }
+
+    .design-b__header {
+      border: 1px solid rgba(0, 240, 255, 0.3);
+      border-radius: 0 0 6px 6px;
+      padding: 2rem 1.5rem;
+      margin-bottom: 2.5rem;
+      background: linear-gradient(180deg, rgba(10, 10, 30, 0.95) 0%, rgba(5, 5, 20, 0.8) 100%);
+      box-shadow: 0 0 40px rgba(0, 240, 255, 0.08), inset 0 0 60px rgba(255, 0, 128, 0.03);
+    }
+
+    .design-b__hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    @media (max-width: 700px) {
+      .design-b__hero { grid-template-columns: 1fr; }
+      .design-b__avatar-wrap { justify-self: center; }
+    }
+
+    .design-b__prompt {
+      margin: 0 0 0.5rem;
+      font-size: 0.85rem;
+      color: #00ff88;
+    }
+
+    .design-b__blink {
+      animation: design-b-blink 1s step-end infinite;
+    }
+
+    @keyframes design-b-blink {
+      50% { opacity: 0; }
+    }
+
+    .design-b__glitch {
+      position: relative;
+      margin: 0 0 0.5rem;
+      font-size: clamp(2rem, 5.5vw, 3.5rem);
+      font-weight: 900;
+      color: #fff;
+      text-shadow: 0 0 20px rgba(0, 240, 255, 0.8), 0 0 40px rgba(255, 0, 128, 0.4);
+      letter-spacing: 0.12em;
+    }
+
+    .design-b__glitch::before,
+    .design-b__glitch::after {
+      content: attr(data-text);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .design-b__glitch::before {
+      color: #ff00aa;
+      animation: design-b-glitch-1 3s infinite linear;
+      clip-path: polygon(0 0, 100% 0, 100% 35%, 0 35%);
+    }
+
+    .design-b__glitch::after {
+      color: #00f0ff;
+      animation: design-b-glitch-2 2.5s infinite linear;
+      clip-path: polygon(0 65%, 100% 65%, 100% 100%, 0 100%);
+    }
+
+    @keyframes design-b-glitch-1 {
+      0%, 90%, 100% { transform: translate(0); }
+      92% { transform: translate(-3px, 1px); }
+      94% { transform: translate(3px, -1px); }
+    }
+
+    @keyframes design-b-glitch-2 {
+      0%, 88%, 100% { transform: translate(0); }
+      90% { transform: translate(3px, 2px); }
+      93% { transform: translate(-2px, -1px); }
+    }
+
+    .design-b__subtitle {
+      margin: 0 0 1.25rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      color: #ff00aa;
+      text-shadow: 0 0 10px rgba(255, 0, 170, 0.5);
+    }
+
+    .design-b__bio p {
+      margin: 0 0 0.75rem;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: #8ab4c4;
+    }
+
+    .design-b__bio a {
+      color: #00f0ff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0, 240, 255, 0.4);
+    }
+
+    .design-b__bio a:hover {
+      color: #ff00aa;
+      border-color: #ff00aa;
+      text-shadow: 0 0 8px rgba(255, 0, 170, 0.6);
+    }
+
+    .design-b__avatar-wrap {
+      text-align: center;
+    }
+
+    .design-b__avatar-ring {
+      padding: 4px;
+      border: 2px solid #00f0ff;
+      border-radius: 4px;
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.5), inset 0 0 20px rgba(0, 240, 255, 0.1);
+      animation: design-b-pulse 2.5s ease-in-out infinite;
+    }
+
+    @keyframes design-b-pulse {
+      0%, 100% { box-shadow: 0 0 20px rgba(0, 240, 255, 0.5), inset 0 0 20px rgba(0, 240, 255, 0.1); }
+      50% { box-shadow: 0 0 30px rgba(255, 0, 170, 0.6), inset 0 0 20px rgba(255, 0, 170, 0.15); border-color: #ff00aa; }
+    }
+
+    .design-b__avatar {
+      display: block;
+      width: 8.75rem;
+      height: 8.75rem;
+      object-fit: cover;
+      filter: contrast(1.1) saturate(1.2);
+    }
+
+    .design-b__avatar-label {
+      display: block;
+      margin-top: 0.5rem;
+      font-size: 0.65rem;
+      color: #00ff88;
+      letter-spacing: 0.2em;
+      animation: design-b-blink 1.5s step-end infinite;
+    }
+
+    .design-b__map { margin-bottom: 2.5rem; }
+
+    .design-b__panel {
+      position: relative;
+      border: 1px solid rgba(0, 240, 255, 0.4);
+      background: #0a0a1a;
+      box-shadow: 0 0 30px rgba(0, 240, 255, 0.1);
+    }
+
+    .design-b__panel-header {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid rgba(0, 240, 255, 0.2);
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+    }
+
+    .design-b__panel-tag { color: #5a7a8a; }
+    .design-b__panel-status {
+      color: #00ff88;
+      animation: design-b-blink 2s step-end infinite;
+    }
+
+    .design-b__block { margin-bottom: 2.5rem; }
+
+    .design-b__section-head {
+      margin: 0 0 0.75rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #00f0ff !important;
+      text-shadow: 0 0 12px rgba(0, 240, 255, 0.5);
+      border-left: 3px solid #ff00aa;
+      padding-left: 0.75rem;
+    }
+
+    .design-b__hash { color: #ff00aa; margin-right: 0.25rem; }
+
+    .design-b__desc {
+      margin: 0 0 1rem;
+      font-size: 0.875rem;
+      line-height: 1.65;
+      color: #6a8a9a;
+      max-width: 48rem;
+    }
+
+    .design-b__desc--small { margin-top: 0.75rem; font-size: 0.8rem; }
+
+    .design-b__cards { display: grid; gap: 1rem; }
+    .design-b__cards--duo { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+    .design-b__card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-height: 200px;
+      padding: 1rem;
+      text-decoration: none;
+      color: #fff;
+      background: var(--card-bg) center / cover no-repeat;
+      background-color: #1a1a2e;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .design-b__card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(255, 0, 170, 0.25);
+    }
+
+    .design-b__card-frame {
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(0, 240, 255, 0.5);
+      pointer-events: none;
+      box-shadow: inset 0 0 30px rgba(0, 240, 255, 0.08);
+    }
+
+    .design-b__card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(5, 5, 16, 0.85) 0%, transparent 50%);
+    }
+
+    .design-b__card > *:not(.design-b__card-frame):not(::after) { position: relative; z-index: 1; }
+
+    .design-b__card-label {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      z-index: 2;
+      padding: 0.3rem 0.6rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      background: rgba(5, 5, 16, 0.9);
+      border: 1px solid #00f0ff;
+      color: #00f0ff;
+    }
+
+    .design-b__card-action {
+      position: relative;
+      z-index: 2;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      color: #ff00aa;
+      text-shadow: 0 0 8px rgba(255, 0, 170, 0.6);
+    }
+
+    .design-b__card--unity { cursor: default; padding: 0; }
+
+    .design-b__unity-row {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 200px;
+    }
+
+    .design-b__unity-tile {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 0.75rem;
+      text-decoration: none;
+      color: #fff;
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      background: var(--card-bg) center / cover no-repeat;
+      border: 1px solid rgba(0, 240, 255, 0.2);
+      transition: border-color 0.2s ease;
+    }
+
+    .design-b__unity-tile::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(5, 5, 16, 0.45);
+    }
+
+    .design-b__unity-tile:hover { border-color: #ff00aa; }
+    .design-b__unity-tile > * { position: relative; z-index: 1; }
+
+    .design-b__unity-go {
+      font-size: 0.65rem;
+      color: #00f0ff;
+      margin-top: 0.25rem;
+    }
+
+    .design-b__contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .design-b__btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem 1.25rem;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-decoration: none;
+      background: transparent;
+      border: 2px solid;
+      cursor: pointer;
+      transition: background 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    }
+
+    .design-b__btn--cyan {
+      color: #00f0ff;
+      border-color: #00f0ff;
+    }
+    .design-b__btn--cyan:hover {
+      background: rgba(0, 240, 255, 0.15);
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.4);
+    }
+
+    .design-b__btn--magenta {
+      color: #ff00aa;
+      border-color: #ff00aa;
+    }
+    .design-b__btn--magenta:hover {
+      background: rgba(255, 0, 170, 0.15);
+      box-shadow: 0 0 20px rgba(255, 0, 170, 0.4);
+    }
+
+    .design-b__btn--green {
+      color: #00ff88;
+      border-color: #00ff88;
+    }
+    .design-b__btn--green:hover {
+      background: rgba(0, 255, 136, 0.15);
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.4);
+    }
+
+    .stamp-button__copied { display: none; }
+    .design-b__btn.is-copied .stamp-button__default { display: none; }
+    .design-b__btn.is-copied .stamp-button__copied { display: inline; color: #00ff88; }
+
+    .design-b__footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem 1rem;
+      padding-top: 2rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      color: #3a5a6a;
+    }
+
+    .design-b__footer a {
+      color: #00f0ff;
+      text-decoration: none;
+    }
+
+    .design-b__footer a:hover { color: #ff00aa; }
+
+    :global(body.map-expanded) .map-panel,
+    :global(body.map-expanded) .map-panel__inner { overflow: visible; }
+    :global(body.map-expanded) .home-map-row { position: relative; z-index: 100; }
+    :global(body.map-expanded) .design-b__main,
+    :global(body.map-expanded) .design-b__footer,
+    :global(body.map-expanded) .design-b__header { visibility: hidden; pointer-events: none; }
+    :global(body.map-expanded) .design-b__contact { display: none; }
+    :global(body.map-expanded) .portrait-anchor { display: none; }
+  </style>
+</BaseLayout>

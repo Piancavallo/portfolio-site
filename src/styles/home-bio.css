@@ -94,12 +94,11 @@
   color: var(--ink);
 }
 
-/* Home sentence wrappers share story-link hover/reset */
+/* Shared chrome only — color/font/display come from story-links.css */
 .bio-home__sentence a,
 .bio-home__effect,
 .bio-home__email {
   text-decoration: none;
-  display: inline;
   border: none;
   background: none;
   padding: 0;

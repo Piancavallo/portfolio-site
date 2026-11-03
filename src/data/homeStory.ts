@@ -53,13 +53,16 @@ export const homeStory: HomeStory = {
       { type: 'text', value: ' with pictures of the places he\'s lived.' },
     ],
     [
-      { type: 'text', value: 'When Conner\'s not moving, he likes to ' },
-      { type: 'link', label: 'garden ', href: '/garden', style: 'lime' },
-      { type: 'text', value: 'and ' },
-      { type: 'link', label: 'read ', href: '/reading', style: 'berry' },
-      { type: 'text', value: 'and ' },
-      { type: 'text', value: 'play games' },
-      { type: 'link', label: ', among other things', href: '/projects', style: 'teal'},
+      { type: 'text', value: "When Conner's not moving, he likes to " },
+      { type: 'link', label: 'garden', href: '/garden', style: 'lime' },
+      { type: 'text', value: ' and ' },
+      { type: 'link', label: 'read', href: '/reading', style: 'berry' },
+      { type: 'text', value: ' and game.' },
+    ],
+    [
+      { type: 'text', value: "He also codes " },
+      { type: 'link', label: 'things', href: '/projects', style: 'teal' },
+      {type: 'text', value: ', like this website you\'re seeing. ' }
     ],
     [
       { type: 'text', value: 'In 2017, Conner enlisted in the ' },
@@ -72,7 +75,7 @@ export const homeStory: HomeStory = {
       { type: 'text', value: " not crash into each other."},
     ],
     [
-      { type: 'text', value: 'After that, Conner moved back home to Kansas to help his mother recover from a serious accident.' },
+      { type: 'text', value: 'After four years, Conner moved back home to Kansas to help his mother recover from a stroke.' },
     ],
     [
       { type: 'text', value: 'Eventually, Conner moved to Arkansas and worked on a ' },

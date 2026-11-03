@@ -9,7 +9,7 @@ interface Props {
 const { segments } = Astro.props;
 
 function styleClass(style?: StoryLinkStyle) {
-  return style ? `story-link--${style}` : 'story-link--teal';
+  return `story-link ${style ? `story-link--${style}` : 'story-link--teal'}`;
 }
 ---
 
