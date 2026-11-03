@@ -1,0 +1,81 @@
+/* Shared playful inline link styles (home story + projects) */
+
+.story-link {
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  line-height: inherit;
+  vertical-align: baseline;
+  transition: filter 0.15s ease, transform 0.15s ease;
+  font: inherit;
+}
+
+.story-link:hover,
+.story-link:focus-visible {
+  filter: brightness(1.08);
+  outline: none;
+}
+
+.story-link--rose {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 600;
+  color: #e11d48;
+  font-size: 1.12em;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+
+.story-link--teal {
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+  color: #0d9488;
+  font-size: 1.35em;
+  transform: rotate(1.5deg);
+  display: inline-block;
+}
+
+.story-link--gold {
+  font-family: 'Bubblegum Sans', system-ui, sans-serif;
+  color: #d97706;
+  font-size: 1.2em;
+  transform: rotate(-1deg);
+  display: inline-block;
+}
+
+.story-link--berry {
+  font-family: 'Pacifico', cursive;
+  color: #7c3aed;
+  font-size: 1.05em;
+  transform: rotate(1deg);
+  display: inline-block;
+}
+
+.story-link--sky {
+  font-family: 'Patrick Hand', cursive;
+  color: #2563eb;
+  font-size: 1.25em;
+  transform: rotate(-1.5deg);
+  display: inline-block;
+}
+
+.story-link--lime {
+  font-family: 'Comfortaa', system-ui, sans-serif;
+  font-weight: 700;
+  color: #65a30d;
+  font-size: 1.1em;
+  transform: rotate(2deg);
+  display: inline-block;
+}
+
+.story-link--coral {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 600;
+  color: #ea580c;
+  font-size: 1.15em;
+  transform: rotate(-2.5deg);
+  display: inline-block;
+}
