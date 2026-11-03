@@ -1,12 +1,18 @@
+import type { StoryLinkStyle } from './homeStory';
+
 export type ProjectStatus = 'live' | 'wip' | 'planned';
+
+export type ProjectSummarySegment =
+  | { type: 'text'; value: string }
+  | { type: 'link'; label: string; style?: StoryLinkStyle };
 
 export type ProjectEntry = {
   id: string;
   title: string;
-  summary: string;
+  summary: ProjectSummarySegment[];
   status: ProjectStatus;
   playUrl?: string;
-  /** Link text for playUrl. Defaults to "Play". */
+  /** @deprecated Main CTA is the playful summary link. */
   playLabel?: string;
   githubUrl?: string;
   imageSrc?: string;
@@ -34,16 +40,37 @@ export const projectSections: ProjectSection[] = [
   {
     id: 'apps',
     title: 'Apps',
-    intro: 'National Parks explorer built with the NPS API.',
+    intro: 'Small tools and explorers I\'ve shipped to the web.',
     projects: [
+      {
+        id: 'herb-profit-tracker',
+        title: 'Herb Run Tracker',
+        summary: [
+          { type: 'text', value: 'An ' },
+          { type: 'link', label: 'OSRS herb run profit tracker', style: 'teal' },
+          {
+            type: 'text',
+            value:
+              ' — log runs, see per-run profit and cumulative totals, all stored in the browser.',
+          },
+        ],
+        status: 'live',
+        playUrl: 'https://herb-run-tracker.netlify.app/',
+        githubUrl: 'https://github.com/Piancavallo/herb-profit-tracker',
+      },
       {
         id: 'trail-atlas-api',
         title: 'Trail Atlas',
-        summary:
-          'A React + TypeScript app for exploring U.S. National Parks via the NPS API — routing, React Query, and API-ready architecture.',
+        summary: [
+          { type: 'text', value: 'A React + TypeScript app for exploring ' },
+          { type: 'link', label: 'U.S. National Parks', style: 'sky' },
+          {
+            type: 'text',
+            value: ' via the NPS API — routing, React Query, and API-ready architecture.',
+          },
+        ],
         status: 'wip',
         playUrl: 'https://trail-atlas.netlify.app/',
-        playLabel: 'Open app',
         imageSrc: '/images/NPS_API.jpg',
       },
     ],
@@ -56,8 +83,14 @@ export const projectSections: ProjectSection[] = [
       {
         id: 'tank-drivers-ed',
         title: "Tank Driver's Ed",
-        summary:
-          'A Unity prototype that taught user controls, collision physics, and camera control.',
+        summary: [
+          { type: 'text', value: 'A ' },
+          { type: 'link', label: 'Unity vehicle prototype', style: 'gold' },
+          {
+            type: 'text',
+            value: ' that taught user controls, collision physics, and camera control.',
+          },
+        ],
         status: 'live',
         playUrl: 'https://piancavallo.itch.io/unity-vehicle-demo',
         imageSrc: '/images/Unity Tank driving thumbnail.jpg',
@@ -68,7 +101,11 @@ export const projectSections: ProjectSection[] = [
       {
         id: 'soccer',
         title: 'Soccer',
-        summary: 'Another Unity prototype — try to stop the balls from going in your net.',
+        summary: [
+          { type: 'text', value: 'Another ' },
+          { type: 'link', label: 'Unity keepaway prototype', style: 'coral' },
+          { type: 'text', value: ' — try to stop the balls from going in your net.' },
+        ],
         status: 'live',
         playUrl: 'https://piancavallo.itch.io/soccer',
         imageSrc: '/images/Soccer.jpg',
@@ -79,7 +116,11 @@ export const projectSections: ProjectSection[] = [
       {
         id: 'dodge-the-creeps',
         title: 'Dodge the Creeps!',
-        summary: 'A short Godot / itch.io game — dodge the creeps and survive.',
+        summary: [
+          { type: 'text', value: 'A short ' },
+          { type: 'link', label: 'Godot survival game', style: 'berry' },
+          { type: 'text', value: ' — dodge the creeps and survive.' },
+        ],
         status: 'live',
         playUrl: 'https://piancavallo.itch.io/dodge-the-creeps',
         imageSrc: '/images/dodge-the-creeps.jpg',

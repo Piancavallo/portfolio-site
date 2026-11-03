@@ -45,29 +45,26 @@ export const homeStory: HomeStory = {
   portraitAlt: 'Conner Myers',
   sentences: [
     [
-      { type: 'text', value: 'When people ask Conner where he\'s from, he usually shrugs.' },
+      { type: 'text', value: 'Conner has lived in lots of places.' },
     ],
     [
-      { type: 'text', value: 'This is because Conner\'s lived a dozen places, give or take.' },
-    ],
-    [
-      { type: 'text', value: 'So he made a ' },
+      { type: 'text', value: 'He made a ' },
       { type: 'link', label: 'timeline', href: '/map', style: 'sky' },
-      { type: 'text', value: ' of them for you to look at.' },
+      { type: 'text', value: ' with pictures of the places he\'s lived.' },
     ],
     [
-      { type: 'text', value: 'Conner likes to ' },
+      { type: 'text', value: 'When Conner\'s not moving, he likes to ' },
       { type: 'link', label: 'garden ', href: '/garden', style: 'lime' },
       { type: 'text', value: 'and ' },
       { type: 'link', label: 'read ', href: '/reading', style: 'berry' },
       { type: 'text', value: 'and ' },
-      { type: 'link', label: 'code', href: '/projects', style: 'teal' },
-      { type: 'text', value: ', among other things.' },
+      { type: 'text', value: 'play games' },
+      { type: 'link', label: ', among other things', href: '/projects', style: 'teal'},
     ],
     [
-      { type: 'text', value: 'Conner was in the ' },
+      { type: 'text', value: 'In 2017, Conner enlisted in the ' },
       { type: 'link', label: 'Air Force', href: 'https://www.af.mil/', style: 'sky', external: true },
-      { type: 'text', value: ' for four years.' },
+      { type: 'text', value: '.' },
     ],
     [
       { type: 'text', value: 'He helped miltary ' },
@@ -75,15 +72,12 @@ export const homeStory: HomeStory = {
       { type: 'text', value: " not crash into each other."},
     ],
     [
-      { type: 'text', value: 'That was a very nice thing of Conner to do.' },
+      { type: 'text', value: 'After that, Conner moved back home to Kansas to help his mother recover from a serious accident.' },
     ],
     [
-      { type: 'text', value: 'After that, Conner moved back home to Kansas to take care of his mother.' },
-    ],
-    [
-      { type: 'text', value: 'Once she got better, Conner went to work on a ' },
+      { type: 'text', value: 'Eventually, Conner moved to Arkansas and worked on a ' },
       { type: 'link', label: 'farm ', href: '/farm', style: 'coral' },
-      { type: 'text', value: 'in Arkansas.' },
+      { type: 'text', value: '.' },
     ],
     // [
     //   { type: 'text', value: 'There Conner lived in a barn with lots of ' },
@@ -91,22 +85,19 @@ export const homeStory: HomeStory = {
     //   { type: 'text', value: ' roommates.' },
     // ],
     [
-      { type: 'text', value: "He made many friends and memories, and met his partner there." },
+      { type: 'text', value: "And on that farm he made great friends and memories, and even met his partner, Emily." },
     ],
     [
-      { type: 'text', value: "Conner now lives with his partner on Maryland's eastern shore." },
+      { type: 'text', value: "Conner and Emily now live together on Maryland's eastern shore." },
     ],
     [
-      { type: 'text', value: "He is very happy." },
+      { type: 'text', value: 'In 2026, Conner earned a degree in computer science and cybersecurity.' },
     ],
     [
-      { type: 'text', value: 'Recently, Conner earned his degree in computer science (2026).' },
+      { type: 'text', value: 'Conner is still searching for a job as of November 2026.' },
     ],
     [
-      { type: 'text', value: 'He is now on the prowl for employment.' },
-    ],
-    [
-      { type: 'text', value: 'If you have any information about such things, please let Conner know.' },
+      { type: 'text', value: 'If you have a job, please consider reaching out to Conner.' },
     ],
     [
       { type: 'text', value: 'He has a more detailed ' },
@@ -117,14 +108,14 @@ export const homeStory: HomeStory = {
         external: true,
         style: 'berry',
       },
-      { type: 'text', value: ", if you like that kind of thing." },
+      { type: 'text', value: ", if you\'re into that sort of thing." },
     ],
     [
-      { type: 'text', value: 'Conner also has an email he sometimes checks: ' },
+      { type: 'text', value: 'Conner also has an email: ' },
       { type: 'email', style: 'teal' },
     ],
     [
-      { type: 'text', value: 'And that\'s all Conner wrote.' },
+      { type: 'text', value: 'To be continued... (maybe)' },
     ],
   ],
 };
