@@ -88,10 +88,10 @@ export const homeStory: HomeStory = {
     //   { type: 'text', value: ' roommates.' },
     // ],
     [
-      { type: 'text', value: "And on that farm he made great friends and memories, and even met his partner, Emily." },
+      { type: 'text', value: "And on that farm he made great friends and memories, and even met his partner." },
     ],
     [
-      { type: 'text', value: "Conner and Emily now live together on Maryland's eastern shore." },
+      { type: 'text', value: "Conner and his partner now live together in Maryland." },
     ],
     [
       { type: 'text', value: 'In 2026, Conner earned a degree in computer science and cybersecurity.' },
@@ -116,9 +116,6 @@ export const homeStory: HomeStory = {
     [
       { type: 'text', value: 'Conner also has an email: ' },
       { type: 'email', style: 'teal' },
-    ],
-    [
-      { type: 'text', value: 'To be continued... (maybe)' },
     ],
   ],
 };
