@@ -7,7 +7,7 @@ export type StoryLinkStyle =
   | 'lime'
   | 'coral';
 
-export type StoryEffect = 'satellite' | 'spider';
+export type StoryEffect = 'satellite';
 
 export type StorySegment =
   | { type: 'text'; value: string }
@@ -82,11 +82,6 @@ export const homeStory: HomeStory = {
       { type: 'link', label: 'farm ', href: '/farm', style: 'coral' },
       { type: 'text', value: '.' },
     ],
-    // [
-    //   { type: 'text', value: 'There Conner lived in a barn with lots of ' },
-    //   { type: 'effect', label: 'spider', effect: 'spider', style: 'rose' },
-    //   { type: 'text', value: ' roommates.' },
-    // ],
     [
       { type: 'text', value: "And on that farm he made great friends and memories, and even met his partner." },
     ],

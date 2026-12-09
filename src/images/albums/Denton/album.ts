@@ -38,7 +38,7 @@ export default {
     },
     {
       file: "Denton4.jpg",
-      caption: "The aforementioned Andrew.",
+      caption: "Andrew and a fish.",
     },
     {
       file: "Denton5.jpg",
@@ -130,11 +130,11 @@ export default {
     },
     {
       file: "roadtrip.jpg",
-      caption: "",
+      caption: "Only those who've been to Tulsa Oklahoma get it.",
     },
     {
       file: "roadtrip0.jpg",
-      caption: "",
+      caption: "Summer. Car AC no work. Bass Pro pyramid saved us.",
     },
     {
       file: "roadtrip00.jpg",
@@ -162,11 +162,11 @@ export default {
     },
     {
       file: "roadtrip5.jpg",
-      caption: "",
+      caption: "Fumbling last-second for the camera as the state welcome sign zips by. A road-trip classic.",
     },
     {
       file: "roadtrip6.jpg",
-      caption: "",
+      caption: "Georgia aquarium, finally got to see the whale sharks.",
     },
     {
       file: "roadtrip7-1.jpg",

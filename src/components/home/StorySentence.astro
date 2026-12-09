@@ -1,6 +1,5 @@
 ---
 import type { StoryLinkStyle, StorySegment } from '@data/homeStory';
-import SpiderEasterEgg from '@components/home/SpiderEasterEgg';
 
 interface Props {
   segments: StorySegment[];
@@ -25,15 +24,6 @@ function styleClass(style?: StoryLinkStyle) {
             type="button"
             class={`bio-home__email ${styleClass(segment.style)}`}
           ></button>
-        );
-      }
-      if (segment.type === 'effect' && segment.effect === 'spider') {
-        return (
-          <SpiderEasterEgg
-            client:load
-            label={segment.label}
-            className={styleClass(segment.style ?? 'rose')}
-          />
         );
       }
       if (segment.type === 'effect') {
